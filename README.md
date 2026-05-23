@@ -100,8 +100,4 @@ node -e "JSON.parse(require('fs').readFileSync('manifest.json','utf8'))"
 
 ## 致谢
 
-感谢用户提供的参考项目：
-
-- [prinsss/twitter-web-exporter](https://github.com/prinsss/twitter-web-exporter)
-
-该项目的核心思路是从 X Web 已加载的接口响应中提取数据，而不是依赖不稳定的 DOM 文本。这个思路帮助本扩展从最初的页面文本抓取，调整为更可靠的 X Web API 数据读取。
+本项目的数据采集思路借鉴了 [prinsss/twitter-web-exporter](https://github.com/prinsss/twitter-web-exporter)：优先从 X Web 的接口响应中提取结构化数据，而不是依赖不稳定的 DOM 文本。
