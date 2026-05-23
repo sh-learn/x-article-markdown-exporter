@@ -26,7 +26,7 @@
 
 1. 确认 Chrome 中已经登录 X，并且当前账号可以看到目标用户的文章。
 2. 点击 Chrome 工具栏里的扩展图标。
-3. 输入 X 用户名，例如 `snail_9106`。
+3. 输入 X 用户名，例如 `<x_username>`。
 4. 输入目标篇数，例如 `10`。
 5. 点击「开始导出」。
 6. 插件弹窗会切换到采集视图。
@@ -53,10 +53,10 @@ x-articles-{username}-{timestamp}/
 
 ```yaml
 ---
-id: "2054027431640539395"
-author: "snail_9106"
-url: "https://x.com/snail_9106/article/2054027431640539395"
-created_at: "2026-05-13T..."
+id: "<article_id>"
+author: "<x_username>"
+url: "https://x.com/<x_username>/article/<article_id>"
+created_at: "<created_at_iso>"
 source: "api-direct"
 complete: true
 ---
