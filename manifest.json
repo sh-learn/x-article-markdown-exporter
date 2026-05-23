@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "X Article Markdown Exporter",
+  "description": "Download a selected number of articles from an X user profile as Markdown files in a ZIP archive.",
+  "version": "0.6.2",
+  "permissions": ["activeTab", "cookies", "tabs"],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"],
+  "action": {
+    "default_title": "Export X articles",
+    "default_popup": "popup.html"
+  }
+}

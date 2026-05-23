@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Article Collector</title>
+    <link rel="stylesheet" href="collector.css" />
+  </head>
+  <body>
+    <main class="shell collector-shell">
+      <header class="header">
+        <div>
+          <h1>X 文章采集</h1>
+          <p id="subtitle">通过 X Web API 读取，不再打开额外的 x.com 浏览窗口。</p>
+        </div>
+      </header>
+
+      <section class="form">
+        <div class="summary-grid">
+          <div>
+            <span>用户名</span>
+            <strong id="usernameText">-</strong>
+          </div>
+          <div>
+            <span>目标篇数</span>
+            <strong id="limitText">-</strong>
+          </div>
+        </div>
+
+        <button id="startButton" class="button" type="button">选择文件夹并开始</button>
+        <button id="cancelButton" class="button button-secondary" type="button" disabled>停止采集</button>
+      </section>
+
+      <section class="status" aria-live="polite">
+        <div class="status-row">
+          <span id="statusText">等待开始。</span>
+          <span id="countText">0</span>
+        </div>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+      </section>
+
+      <section class="result">
+        <h2>实时日志</h2>
+        <ol id="logList" class="log-list"></ol>
+      </section>
+    </main>
+
+    <script src="collector.js"></script>
+  </body>
+</html>

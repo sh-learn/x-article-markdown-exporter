@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Article Markdown Exporter</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <h1>X 文章导出</h1>
+          <p>将指定用户的公开可见文章保存为 Markdown 压缩包。</p>
+        </div>
+      </header>
+
+      <form id="exportForm" class="form">
+        <label class="field">
+          <span>用户名</span>
+          <input id="username" name="username" autocomplete="off" placeholder="例如 openai" required />
+        </label>
+
+        <label class="field">
+          <span>文章条数</span>
+          <input id="limit" name="limit" type="number" min="1" max="500" step="1" value="50" required />
+        </label>
+
+        <button id="startButton" class="button" type="submit">开始导出</button>
+      </form>
+
+      <section class="status" aria-live="polite">
+        <div class="status-row">
+          <span id="statusText">输入用户名后开始。</span>
+          <span id="countText">0</span>
+        </div>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+      </section>
+
+      <section id="result" class="result" hidden>
+        <h2>导出完成</h2>
+        <p id="resultText"></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
